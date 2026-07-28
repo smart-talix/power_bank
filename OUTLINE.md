@@ -10,8 +10,8 @@
 ## 0. 仓库约定（元信息）
 
 - [x] `README.md`：仓库总入口与导航
-- [ ] 目录规范说明：`products/`、`tech/`、`guides/`、`compare/`、`reference/`、`research/`
-- [ ] 写作规范：每条含「事实 → 依据 → 对选购/产品的启发」，数字标注来源与口径
+- [x] 目录规范说明：`products/`、`tech/`、`guides/`、`compare/`、`reference/`、`research/`（见 `CONVENTIONS.md`）
+- [x] 写作规范：每条含「事实 → 依据 → 对选购/产品的启发」，数字标注来源与口径（见 `CONVENTIONS.md`）
 - [ ] 术语统一表（mAh / Wh / W / PD / PPS 等书写规范）
 
 ## 1. 产品线（products/）
