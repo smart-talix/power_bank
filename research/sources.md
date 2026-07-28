@@ -1,0 +1,37 @@
+# 来源索引（Sources）
+
+> 本研究资料引用的全部公开文章清单。所有 URL 均经核实可访问（核实日期 2026-07-28）。引用时请回溯原文，参数以厂商/标准组织官方口径为准。
+
+## 电池技术 & 能量密度
+
+1. **多款半固态电芯充电宝拆解汇总，谁在率先上车？** — 充电头网 / ChargerLAB（转载于腾讯新闻），2026-03-11
+   <https://news.qq.com/rain/a/20260311A040J500>
+2. **从硅碳负极到半固态电池：25 年新出电子产品续航大爆发** — 充电头网，2025-04-15
+   <https://www.chongdiantou.com/archives/1744714806170.html>
+3. **力神新一代碳硅负极电池被知名充电宝品牌采用！** — 充电头网，2025-07-22
+   <https://www.chongdiantou.com/archives/1753150551759.html>
+4. **NMC vs LFP vs LTO 电池全面对比：能量密度、寿命、安全性与成本深度解析** — Langkawi Power，2025-10-17
+   <https://www.langkawipower.com/News/nmc-vs-lfp-vs-lto-battery.html>
+5. **Comparative Analysis: LFP Vs. Traditional Lithium-Ion Batteries** — Enerlution，2025-08-14
+   <https://www.enerlution.com.cn/a-comparative-analysis-lfp-vs-traditional-lithium-ion-batteries.html>
+
+## 快充协议
+
+6. **6 things you need to know to untangle the USB Power Delivery charging mess** — Android Authority（Robert Triggs），2025-09-30
+   <https://www.androidauthority.com/usb-power-delivery-need-to-know-3602089/>
+7. **AVS vs. PD vs. PPS: What Charger Buyers Need to Know** — Zonsan Power，2025-09-20
+   <https://www.zonsanpower.com/blog/what-is-AVS-and-avs-vs-pd-vs-pps-explained.html>
+
+## GaN 氮化镓
+
+8. **Why GaNPrime™ is the Future of Portable Power** — Anker，2026-05-25
+   <https://www.anker.com/blogs/toplist/why-ganprime-is-the-future-of-portable-power>
+9. **Navitas Powers Xiaomi's Next Generation GaN Charger** — Navitas Semiconductor / GlobeNewswire（转载于 Yahoo Finance），2025-07-31
+   <https://finance.yahoo.com/news/navitas-powers-xiaomi-next-generation-200500161.html>
+
+## 安全 & 热管理
+
+10. **New airline power bank rules: what passengers need to know** — Airline Ratings，2026-03-30
+    <https://www.airlineratings.com/articles/new-airline-power-bank-rules-what-passengers-need-to-know->
+11. **In-flight use of power banks banned as airlines take greater caution** — TTG Asia，2025-03-14
+    <https://www.ttgasia.com/2025/03/14/in-flight-use-of-power-banks-banned-as-airlines-take-greater-caution/>
