@@ -9,7 +9,7 @@
 
 ## 0. 仓库约定（元信息）
 
-- [ ] `README.md`：仓库总入口与导航（当前根目录尚无 README）
+- [x] `README.md`：仓库总入口与导航
 - [ ] 目录规范说明：`products/`、`tech/`、`guides/`、`compare/`、`reference/`、`research/`
 - [ ] 写作规范：每条含「事实 → 依据 → 对选购/产品的启发」，数字标注来源与口径
 - [ ] 术语统一表（mAh / Wh / W / PD / PPS 等书写规范）
