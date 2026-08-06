@@ -1,6 +1,6 @@
 # 来源索引（Sources）
 
-> 本研究资料引用的全部公开文章清单。所有 URL 均经核实可访问（核实日期 2026-07-28）。引用时请回溯原文，参数以厂商/标准组织官方口径为准。
+> 本研究资料引用的全部公开文章清单。所有 URL 均经核实可访问（核实日期 2026-08-06）。引用时请回溯原文，参数以厂商/标准组织官方口径为准。
 
 ## 电池技术 & 能量密度
 
@@ -28,6 +28,14 @@
    <https://www.anker.com/blogs/toplist/why-ganprime-is-the-future-of-portable-power>
 9. **Navitas Powers Xiaomi's Next Generation GaN Charger** — Navitas Semiconductor / GlobeNewswire（转载于 Yahoo Finance），2025-07-31
    <https://finance.yahoo.com/news/navitas-powers-xiaomi-next-generation-200500161.html>
+10. **Decap Analysis Confirms Apple's New 140W Charger is a True GaN Charger** — ChargerLAB
+    <https://www.chargerlab.com/decap-analysis-confirms-apples-new-140w-charger-is-a-true-gan-charger/>
+11. **Best 100W GaN Chargers 2026** — The Gadgeteer（Gadgeteer Staff），2026-05-26
+    <https://the-gadgeteer.com/2026/05/26/best-100w-gan-chargers-2026/>
+12. **GaN Power Bank Technology Guide** — Alibaba B2B Seller Blogs，2026
+    <https://seller.alibaba.com/blogs/2026/southeast-asia/consumer-electronics/gan-power-bank-technology-guide-alibaba-b2b>
+13. **Fast Charging GaN Power Bank Configuration Guide** — Alibaba B2B Seller Blogs，2026
+    <https://seller.alibaba.com/blogs/2026/southeast-asia/consumer-electronics/fast-charging-gan-power-bank-configuration-guide-alibaba-b2b>
 
 ## 安全 & 热管理
 
@@ -38,16 +46,16 @@
 
 ## 无线充电技术
 
-12. **Best Qi2 Power Banks in 2026** — BMX / Hey BMX Blog，2026-01
+14. **Best Qi2 Power Banks in 2026** — BMX / Hey BMX Blog，2026-01
     <https://heybmx.com/blogs/news/best-qi2-power-banks-in-2026>
-13. **MagSafe & Qi2 Wireless Charging: Complete Guide** — Benks Blog，2025
+15. **MagSafe & Qi2 Wireless Charging: Complete Guide** — Benks Blog，2025
     <https://www.benks.com/en-au/blogs/benks-blog/magsafe-qi2-wireless-charging-complete-guide>
 
 ## 新兴技术 & 法规
 
-14. **I tried the future of batteries at CES 2026** — Android Police（Rajesh Pandey），2026-01
+16. **I tried the future of batteries at CES 2026** — Android Police（Rajesh Pandey），2026-01
     <https://www.androidpolice.com/i-tried-the-future-of-batteries-at-ces-2026/>
-15. **Graphene Battery Power Bank: Real-World Guide** — Alibaba Electronics Buying Guides，2025
+17. **Graphene Battery Power Bank: Real-World Guide** — Alibaba Electronics Buying Guides，2025
     <https://electronics.alibaba.com/buyingguides/graphene-battery-power-bank-real-world-guide>
-16. **Sustainability rules for batteries and waste batteries** — EUR-Lex（欧盟官方法规摘要），Regulation 2023/1542
+18. **Sustainability rules for batteries and waste batteries** — EUR-Lex（欧盟官方法规摘要），Regulation 2023/1542
     <https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html>
