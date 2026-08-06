@@ -35,3 +35,19 @@
     <https://www.airlineratings.com/articles/new-airline-power-bank-rules-what-passengers-need-to-know->
 11. **In-flight use of power banks banned as airlines take greater caution** — TTG Asia，2025-03-14
     <https://www.ttgasia.com/2025/03/14/in-flight-use-of-power-banks-banned-as-airlines-take-greater-caution/>
+
+## 无线充电技术
+
+12. **Best Qi2 Power Banks in 2026** — BMX / Hey BMX Blog，2026-01
+    <https://heybmx.com/blogs/news/best-qi2-power-banks-in-2026>
+13. **MagSafe & Qi2 Wireless Charging: Complete Guide** — Benks Blog，2025
+    <https://www.benks.com/en-au/blogs/benks-blog/magsafe-qi2-wireless-charging-complete-guide>
+
+## 新兴技术 & 法规
+
+14. **I tried the future of batteries at CES 2026** — Android Police（Rajesh Pandey），2026-01
+    <https://www.androidpolice.com/i-tried-the-future-of-batteries-at-ces-2026/>
+15. **Graphene Battery Power Bank: Real-World Guide** — Alibaba Electronics Buying Guides，2025
+    <https://electronics.alibaba.com/buyingguides/graphene-battery-power-bank-real-world-guide>
+16. **Sustainability rules for batteries and waste batteries** — EUR-Lex（欧盟官方法规摘要），Regulation 2023/1542
+    <https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html>
