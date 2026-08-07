@@ -1,6 +1,6 @@
 # 来源索引（Sources）
 
-> 本研究资料引用的全部公开文章清单。所有 URL 均经核实可访问（核实日期 2026-08-06）。引用时请回溯原文，参数以厂商/标准组织官方口径为准。
+> 本研究资料引用的全部公开文章清单。所有 URL 均经核实可访问（核实日期 2026-08-07）。引用时请回溯原文，参数以厂商/标准组织官方口径为准。
 
 ## 电池技术 & 能量密度
 
@@ -39,23 +39,44 @@
 
 ## 安全 & 热管理
 
-10. **New airline power bank rules: what passengers need to know** — Airline Ratings，2026-03-30
+14. **New airline power bank rules: what passengers need to know** — Airline Ratings，2026-03-30
     <https://www.airlineratings.com/articles/new-airline-power-bank-rules-what-passengers-need-to-know->
-11. **In-flight use of power banks banned as airlines take greater caution** — TTG Asia，2025-03-14
+15. **In-flight use of power banks banned as airlines take greater caution** — TTG Asia，2025-03-14
     <https://www.ttgasia.com/2025/03/14/in-flight-use-of-power-banks-banned-as-airlines-take-greater-caution/>
 
 ## 无线充电技术
 
-14. **Best Qi2 Power Banks in 2026** — BMX / Hey BMX Blog，2026-01
+16. **Best Qi2 Power Banks in 2026** — BMX / Hey BMX Blog，2026-01
     <https://heybmx.com/blogs/news/best-qi2-power-banks-in-2026>
-15. **MagSafe & Qi2 Wireless Charging: Complete Guide** — Benks Blog，2025
+17. **MagSafe & Qi2 Wireless Charging: Complete Guide** — Benks Blog，2025
     <https://www.benks.com/en-au/blogs/benks-blog/magsafe-qi2-wireless-charging-complete-guide>
 
 ## 新兴技术 & 法规
 
-16. **I tried the future of batteries at CES 2026** — Android Police（Rajesh Pandey），2026-01
+18. **I tried the future of batteries at CES 2026** — Android Police（Rajesh Pandey），2026-01
     <https://www.androidpolice.com/i-tried-the-future-of-batteries-at-ces-2026/>
-17. **Graphene Battery Power Bank: Real-World Guide** — Alibaba Electronics Buying Guides，2025
+19. **Graphene Battery Power Bank: Real-World Guide** — Alibaba Electronics Buying Guides，2025
     <https://electronics.alibaba.com/buyingguides/graphene-battery-power-bank-real-world-guide>
-18. **Sustainability rules for batteries and waste batteries** — EUR-Lex（欧盟官方法规摘要），Regulation 2023/1542
+20. **Sustainability rules for batteries and waste batteries** — EUR-Lex（欧盟官方法规摘要），Regulation 2023/1542
     <https://eur-lex.europa.eu/EN/legal-content/summary/sustainability-rules-for-batteries-and-waste-batteries.html>
+
+## 快充实战兼容性
+
+21. **Charging Review of iPhone 17 Pro Max** — ChargerLAB，2026-08
+    <https://chargerlab.com/charging-review-of-iphone-17-pro-max/>
+22. **Improved Charging Power | Charging Review of iPhone 16 Pro Max** — ChargerLAB，2024-09
+    <https://www.chargerlab.com/improved-charging-power-review-of-iphone-16-pro-max>
+23. **Samsung Galaxy S25 Ultra - Specs** — GSMArena，2025
+    <https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php>
+24. **Google Pixel 9 Pro - Specs** — GSMArena，2024
+    <https://m.gsmarena.com/google_pixel_9_pro-13218.php>
+25. **90W Wired + 50W Wireless | Charging Review of Xiaomi 15 Pro** — ChargerLAB，2025
+    <https://www.chargerlab.com/90w-wired-50w-wireless-charging-review-of-xiaomi-15-pro/>
+26. **100W UFCS | Charging Review of OnePlus 13** — ChargerLAB，2025
+    <https://www.chargerlab.com/100w-ufcs-charging-review-of-oneplus-13/>
+27. **Inventory of UFCS Certified Mobile Devices** — ChargerLAB，2023-2025
+    <https://www.chargerlab.com/inventory-of-ufcs-certified-mobile-devices>
+28. **Portable Power Banks vs Wall Chargers: Which Charges Faster?** — Alibaba，2025
+    <https://www.alibaba.com/product-insights/portable-power-banks-vs-wall-chargers-which-charges-devices-faster.html>
+29. **45W vs 65W vs 100W vs 140W USB-C Charger Guide** — EcoFlow，2025
+    <https://www.ecoflow.com/us/blog/usb-c-charger-wattage-guide>
