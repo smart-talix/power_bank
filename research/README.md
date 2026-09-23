@@ -13,8 +13,12 @@
 | [fast-charging-compatibility-matrix.md](fast-charging-compatibility-matrix.md) | 快充实战兼容性 | 主流手机实测功率、充电宝 vs 墙充对比、UFCS 对国产手机的价值 |
 | [gan-power-devices.md](gan-power-devices.md) | GaN 氮化镓 | GaN 物理特性、集成控制 IC、小型化高功率方案 |
 | [safety-and-thermal.md](safety-and-thermal.md) | 安全 & 热管理 | 热失控防护、BMS、航空携带法规与合规分档 |
+| [thermal-runaway-mechanisms.md](thermal-runaway-mechanisms.md) | 热失控机理与抑制 | TR 温度链、正极/负极热源、材料/结构抑制、PCM、预警（工程深度补充航空法规篇） |
 | [wireless-charging-tech.md](wireless-charging-tech.md) | 无线充电 | Qi2 / Qi2.2 / MagSafe 技术原理、功率限制、磁吸赛道机会 |
 | [emerging-tech-and-regulations.md](emerging-tech-and-regulations.md) | 新兴技术 & 法规 | 半固态量产、石墨烯实测、欧盟 2023/1542 强制合规 |
+| [sodium-ion-batteries.md](sodium-ion-batteries.md) | 钠离子电池 | 175 Wh/kg CATL Naxtra、低温与安全优势、与锂电错位互补 |
+| [bms-and-cell-balancing.md](bms-and-cell-balancing.md) | BMS 与电芯均衡 | 被动/主动均衡对比、AFE/电量计/保护、Kelvin 布局 |
+| [charging-ic-and-buck-boost.md](charging-ic-and-buck-boost.md) | 充电 IC 与双向升降压 | 双向 buck-boost 控制器、单芯片 140W PD SOC、GaN 集成 |
 | [sources.md](sources.md) | 来源索引 | 全部文章标题、日期、URL 清单 |
 
 ## 方向速览
@@ -43,4 +47,4 @@ GaN 器件      宽禁带半导体，高效低热，是小型化高功率充电�
 
 - 新增文章：在对应方向文件追加条目，并同步更新 [sources.md](sources.md)。
 - 所有参数标注来源与日期；平台/标准变化后及时标记过期。
-- 最后更新：2026-08-07（新增快充实战兼容性矩阵）。
+- 最后更新：2026-09-23（新增热失控机理、钠离子电池、BMS 与均衡、充电 IC 四个方向）。

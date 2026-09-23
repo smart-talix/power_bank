@@ -80,3 +80,32 @@
     <https://www.alibaba.com/product-insights/portable-power-banks-vs-wall-chargers-which-charges-devices-faster.html>
 29. **45W vs 65W vs 100W vs 140W USB-C Charger Guide** — EcoFlow，2025
     <https://www.ecoflow.com/us/blog/usb-c-charger-wattage-guide>
+
+## 热失控机理与抑制（工程视角）
+
+30. **Safety Methods for Mitigating Thermal Runaway of Lithium-Ion Batteries—A Review** — *Fire* 8(6):223（Jun Deng, Zhen Hu, Jian Chen 等，西安科技大学），2025-05-31
+    <https://www.mdpi.com/2571-6255/8/6/223>
+31. **Thermal Runaway in Lithium-Ion Batteries: A Review of Mechanisms, Prediction Approaches, and Mitigation Strategies** — *Batteries* 12(3):88（Zeyu Chen, Jiakai Zhang 等，东北大学），2026-03-03
+    <https://www.mdpi.com/2313-0105/12/3/88>
+32. **Quantitative evaluation of thermal runaway in lithium-ion batteries under critical heating conditions to enhance safety** — *Scientific Reports*（Nature Portfolio），2025
+    <https://www.nature.com/articles/s41598-025-07824-7>
+
+## 钠离子电池
+
+33. **Naxtra Battery Breakthrough & Dual-Power Architecture: CATL Pioneers the Multi-Power Era** — CATL（宁德时代）官方新闻，2025-04-21
+    <https://www.catl.com/en/news/6401.html>
+34. **2025 VERDICT: Sodium vs Lithium Battery Showdown – Which Wins?** — Highstar（江苏海四达）博客，2025-11-05
+    <https://en.highstar.com/blog/2025-sodium-vs-lithium-battery-showdown-which-wins>
+
+## BMS 与电芯均衡
+
+35. **BMS IC Guide: Cell Balancing, Protection, and Fuel Gauge Design** — PCBSync（合同 PCB/组装工程指南），无日期标注
+    <https://pcbsync.com/battery-management-ic-guide/>
+
+## 充电 IC 与双向升降压
+
+36. **New Buck-Boost Controller Offers Versatile Solutions for USB-PD Fast Charging (AN073, RT6190)** — Richtek Technology，无日期标注
+    <https://www.richtek.com/Design%20Support/Technical%20Document/AN073?sc_lang=en>
+37. **Innovating Power: Exploring Six 140W PD3.1 Power Bank PMICs** — ChargerLAB（Joey），2023-09-14
+    <https://www.chargerlab.com/innovating-power-exploring-six-140w-pd3-1-power-bank-pmics/>
+
